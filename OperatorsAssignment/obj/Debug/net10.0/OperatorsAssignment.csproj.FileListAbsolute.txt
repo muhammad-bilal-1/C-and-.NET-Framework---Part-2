@@ -1,0 +1,16 @@
+C:\Users\Samsung\Documents\GitHub\C# and .NET Framework - Part 2\OperatorsAssignment\bin\Debug\net10.0\OperatorsAssignment.exe
+C:\Users\Samsung\Documents\GitHub\C# and .NET Framework - Part 2\OperatorsAssignment\bin\Debug\net10.0\OperatorsAssignment.deps.json
+C:\Users\Samsung\Documents\GitHub\C# and .NET Framework - Part 2\OperatorsAssignment\bin\Debug\net10.0\OperatorsAssignment.runtimeconfig.json
+C:\Users\Samsung\Documents\GitHub\C# and .NET Framework - Part 2\OperatorsAssignment\bin\Debug\net10.0\OperatorsAssignment.dll
+C:\Users\Samsung\Documents\GitHub\C# and .NET Framework - Part 2\OperatorsAssignment\bin\Debug\net10.0\OperatorsAssignment.pdb
+C:\Users\Samsung\Documents\GitHub\C# and .NET Framework - Part 2\OperatorsAssignment\obj\Debug\net10.0\OperatorsAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Samsung\Documents\GitHub\C# and .NET Framework - Part 2\OperatorsAssignment\obj\Debug\net10.0\OperatorsAssignment.AssemblyInfoInputs.cache
+C:\Users\Samsung\Documents\GitHub\C# and .NET Framework - Part 2\OperatorsAssignment\obj\Debug\net10.0\OperatorsAssignment.AssemblyInfo.cs
+C:\Users\Samsung\Documents\GitHub\C# and .NET Framework - Part 2\OperatorsAssignment\obj\Debug\net10.0\OperatorsAssignment.csproj.CoreCompileInputs.cache
+C:\Users\Samsung\Documents\GitHub\C# and .NET Framework - Part 2\OperatorsAssignment\obj\Debug\net10.0\OperatorsAssignment.sourcelink.json
+C:\Users\Samsung\Documents\GitHub\C# and .NET Framework - Part 2\OperatorsAssignment\obj\Debug\net10.0\OperatorsAssignment.dll
+C:\Users\Samsung\Documents\GitHub\C# and .NET Framework - Part 2\OperatorsAssignment\obj\Debug\net10.0\refint\OperatorsAssignment.dll
+C:\Users\Samsung\Documents\GitHub\C# and .NET Framework - Part 2\OperatorsAssignment\obj\Debug\net10.0\OperatorsAssignment.pdb
+C:\Users\Samsung\Documents\GitHub\C# and .NET Framework - Part 2\OperatorsAssignment\obj\Debug\net10.0\OperatorsAssignment.genruntimeconfig.cache
+C:\Users\Samsung\Documents\GitHub\C# and .NET Framework - Part 2\OperatorsAssignment\obj\Debug\net10.0\ref\OperatorsAssignment.dll
+C:\Users\Samsung\Documents\GitHub\C# and .NET Framework - Part 2\OperatorsAssignment\obj\Debug\net10.0\Operator.A473B87C.Up2Date
